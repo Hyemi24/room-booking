@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title>숭문고 실습실 예약</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="실습실 예약">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1f4238">
+  <style>
+    html, body { margin: 0; height: 100%; background: #1f4238; }
+    body {
+      box-sizing: border-box;
+      height: 100vh;
+      height: 100dvh;
+      padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+    }
+    iframe { display: block; width: 100%; height: 100%; border: 0; }
+  </style>
+</head>
+<body>
+  <!--
+    구글 계정이 여러 개 로그인된 크롬에서는 앱스크립트 주소가 /u/1/ 로 바뀌어 열리지 않는다.
+    credentialless: 로그인 정보(쿠키) 없이 불러와 이 문제를 피한다.
+    이 속성을 모르는 Safari와 Firefox는 다른 사이트의 쿠키를 원래 분리하거나 막는다.
+  -->
+  <iframe credentialless title="숭문고 실습실 예약"
+    src="https://script.google.com/macros/s/AKfycbxqBnCiiIOlGMhx55cTWzJ1c8jYpfFRMnVc8iyjoF5UOBVUadSxbx3P7bByVfDDaf8q/exec"></iframe>
+</body>
+</html>
